@@ -6,7 +6,7 @@ Straightforward, lightning-fast **Client/Server fiber-blocking HTTP and WebSocke
 **Blazar** uses:
 
 - The [Timbre](https://github.com/ptaoussanis/timbre) Clojure logging framework
-- [http-kit](http://http-kit.org/)'s asynchronous HTTP/WebSocket Server and HTTP Client APIs
+- [http-kit](https://http-kit.github.io/)'s asynchronous HTTP/WebSocket Server and HTTP Client APIs
 - [Gniazdo](https://github.com/stylefruits/gniazdo)'s asynchronous WebSocket Client API
 - The excellent [Pulsar](https://github.com/puniverse/pulsar) library based on Parallel Universe's [Comsat](https://github.com/puniverse/comsat) stack to provide straightforward, lightning-fast fiber-blocking HTTP/WebSocket Client and Server APIs, and a fiber-blocking ring adapter, for Clojure on top of the above
 
